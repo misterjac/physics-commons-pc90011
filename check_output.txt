@@ -1,0 +1,6 @@
+4203 endpoint pairs passed the minimum-area check over all support paths
+Exact Haar block integrals: both ranks at six moment orders
+Half-rate list-size coefficient: 9/32 nats
+L=2, depth=2: E[2^L Tr(rho_bar^2)-1] = 0.8533333333
+L=4, depth=4: E[2^L Tr(rho_bar^2)-1] = 0.2191887303
+L=6, depth=6: E[2^L Tr(rho_bar^2)-1] = 0.0134976557

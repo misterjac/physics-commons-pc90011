@@ -1,0 +1,63 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T16:55:08.596Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T16:58:15.910Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T16:58:57.418Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T16:59:21.839Z",
+      "tool": "local shell",
+      "created_files": [
+        "independent.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T17:00:10.023Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "audit.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T17:00:29.629657+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "4203 endpoint pairs passed the minimum-area check over all support paths\nExact Haar block integrals: both ranks at six moment orders\nHalf-rate list-size coefficient: 9/32 nats\nL=2, depth=2: E[2^L Tr(rho_bar^2)-1] = 0.8533333333\nL=4, depth=4: E[2^L Tr(rho_bar^2)-1] = 0.2191887303\nL=6, depth=6: E[2^L Tr(rho_bar^2)-1] = 0.0134976557\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T17:00:29.847795+00:00",
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "stdout": "Four-qubit Haar mean excess purity: 0.227301, standard error 0.010418\n27 fixed-circuit outputs passed the explicit separable-mixture reconstruction\nFixed-mask mean Z_2: 0.177827, analytic upper bound 0.240000\nFixed-mask mean Z_4: 0.011359, analytic upper bound 0.032653\n"
+    }
+  ]
+}

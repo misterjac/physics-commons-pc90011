@@ -1,0 +1,4 @@
+Four-qubit Haar mean excess purity: 0.227301, standard error 0.010418
+27 fixed-circuit outputs passed the explicit separable-mixture reconstruction
+Fixed-mask mean Z_2: 0.177827, analytic upper bound 0.240000
+Fixed-mask mean Z_4: 0.011359, analytic upper bound 0.032653
